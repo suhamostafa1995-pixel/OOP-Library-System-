@@ -1,4 +1,7 @@
 package org.example;
 
-public class Exception {
+public class LibraryException extends Exception {
+    public LibraryException(String message) {
+        super(message);
+    }
 }
